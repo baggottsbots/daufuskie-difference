@@ -302,3 +302,5 @@ button{font:inherit;cursor:pointer}
 .show.is-cancelled .show-main h4{color:#514941}
 .show.is-cancelled .tag-cancelled{background:#ece0d2;color:#654630}
 .show-note{margin-top:5px;font-size:.92rem;line-height:1.45;color:var(--ink-soft);overflow-wrap:anywhere}
+
+.site-footer .credits{margin:10px 0 0;font-size:.74rem;color:var(--ink-soft);opacity:.75}.site-footer .credits a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.2);text-underline-offset:2px}.site-footer .credits a:hover{color:#1b4a8b;opacity:1}
