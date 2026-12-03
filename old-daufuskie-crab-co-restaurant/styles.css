@@ -348,3 +348,5 @@ button{cursor:pointer}
   .crab-logo img{max-width:260px}
   .store-callout .btn{width:100%}
 }
+
+.site-footer .credits{margin:10px 0 0;font-size:.74rem;color:var(--ink-soft);opacity:.75}.site-footer .credits a{color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.2);text-underline-offset:2px}.site-footer .credits a:hover{color:#1b4a8b;opacity:1}
