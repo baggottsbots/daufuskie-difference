@@ -508,6 +508,21 @@ table.schedule tr.today td{background:rgba(223,58,47,.18)}
 .event-note,.mrow-note{display:block;font-size:.93rem;line-height:1.4;color:var(--ink-soft);overflow-wrap:anywhere}
 .mrow-note{margin-top:4px;font-weight:600}
 
+.nye-promo{background:linear-gradient(160deg,#081c38 0%,#0e2f5c 60%,#1b4a8b 100%);color:#fff}
+  .nye-promo-grid{display:grid;gap:clamp(24px,4vw,56px);align-items:center}
+  @media (min-width:860px){.nye-promo-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  .nye-promo-img{display:block;width:100%;max-width:560px;justify-self:center;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .nye-promo-img img{display:block;width:100%;height:auto;transition:transform .6s ease}
+  .nye-promo-img:hover img{transform:scale(1.03)}
+  .nye-promo .script{display:block;color:#ffd9a8;margin-bottom:10px}
+  .nye-promo h2{color:#fff;margin-bottom:14px}
+  .nye-promo p{color:#d9e4f4;font-size:1.1rem;max-width:46ch}
+  .nye-promo-facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 26px;font-weight:700}
+  .nye-promo-facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e6be6e;margin-right:9px;vertical-align:middle}
+  .nye-promo .btn.nye-promo-btn{position:relative;overflow:hidden;isolation:isolate;background:#e6be6e;color:#0e2f5c;border-color:transparent;font-weight:800;animation:nyeGlow 2.8s ease-in-out infinite}
+  .nye-promo .btn.nye-promo-btn:hover{background:#f0cf85;color:#0e2f5c}
+  @media (max-width:640px){.nye-promo .btn.nye-promo-btn{width:100%}}
+
 .dd-fam-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   @media(max-width:1000px){.dd-fam-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.dd-fam-grid{grid-template-columns:1fr}}
