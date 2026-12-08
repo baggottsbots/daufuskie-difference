@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Event","name":"New Year's Eve on Daufuskie","startDate":"2026-12-31","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"New Year's Eve dinner party hosted by Danielle Hicks. Three-course prime rib dinner with champagne.","image":"https://paymegpt.com/objects/quick-uploads/2/0a705a750f15699e.jpg","location":{"@type":"Place","name":"Old Daufuskie Crab Co. at Freeport Marina","address":{"@type":"PostalAddress","addressLocality":"Daufuskie Island","addressRegion":"SC","addressCountry":"US"}},"organizer":{"@type":"Organization","name":"The Daufuskie Difference","url":"https://daufuskiedifference.com/"},"offers":{"@type":"Offer","price":"85","priceCurrency":"USD","availability":"https://schema.org/LimitedAvailability","url":"https://daufuskiedifference.com/new-years-eve/"}}
+{"@context":"https://schema.org","@type":"Event","name":"New Year's Eve on Daufuskie","startDate":"2026-12-31T17:00:00-05:00","endDate":"2026-12-31T21:00:00-05:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"New Year's Eve dinner party hosted by Danielle Hicks. Three-course prime rib dinner with champagne.","image":"https://paymegpt.com/objects/quick-uploads/2/0a705a750f15699e.jpg","location":{"@type":"Place","name":"Old Daufuskie Crab Co. at Freeport Marina","address":{"@type":"PostalAddress","addressLocality":"Daufuskie Island","addressRegion":"SC","addressCountry":"US"}},"organizer":{"@type":"Organization","name":"The Daufuskie Difference","url":"https://daufuskiedifference.com/"},"offers":{"@type":"Offer","price":"85","priceCurrency":"USD","availability":"https://schema.org/LimitedAvailability","url":"https://daufuskiedifference.com/new-years-eve/"}}
 </script>
 
 <style id="dd-pills">
@@ -436,7 +436,7 @@
     <span class="script">Ring in 2027 on Daufuskie time.</span>
     <h1>New Year's Eve on Daufuskie</h1>
     <p class="host">Hosted by Danielle Hicks</p>
-    <p>Thursday, December 31, 2026 at Old Daufuskie Crab Co., Freeport Marina. A three-course prime rib dinner with champagne.</p>
+    <p>Thursday, December 31, 2026, 5:00 to 9:00 PM at Old Daufuskie Crab Co., Freeport Marina. A three-course prime rib dinner with champagne.</p>
     <div class="nye-actions">
       <a class="btn btn-red" href="#tickets">Get Your Tickets</a>
       <a class="btn btn-ghost" href="#menu">See the Menu</a>
@@ -453,8 +453,8 @@
       <h2>A proper New Year's Eve dinner</h2>
       <p>Close out the year the island way: a three-course prime rib dinner on the water, champagne to toast with, and good company at Freeport Marina. One price covers the whole plate.</p>
       <ul class="facts">
-        <li><b>Start and end time</b><span data-time>Coming soon. Ticket holders get the full schedule by email.</span></li>
-        <li><b>Getting there and back</b><span data-boat>Late boat details are being finalized and will be posted here and emailed to ticket holders.</span></li>
+        <li><b>Start and end time</b><span data-time>Thursday, December 31, 5:00 to 9:00 PM. Dinner is served during Danielle's set.</span></li>
+        <li><b>Getting there and back</b><span data-boat>Ride the ferry over from Broad Creek Marina on Hilton Head. Evening return boat details are emailed to every ticket holder before the event.</span></li>
         <li><b>Where</b><span>Old Daufuskie Crab Co. at Freeport Marina, Daufuskie Island, SC</span></li>
       </ul>
     </div>
@@ -486,7 +486,7 @@
       <p>Tickets are $85 per person and must be purchased ahead of time. When seats are gone, they are gone.</p>
       <p>Right after checkout you will get a confirmation email with a ticket you can add to Apple Wallet or Google Wallet. Show it at check-in. One pass covers your whole party.</p>
       <details><summary>What does my ticket include?</summary><p>Three courses: soup or salad, then prime rib with a baked potato and vegetable medley, then key lime pie for dessert. Champagne is included: one bottle for every two tickets, or a half bottle for a single ticket.</p></details>
-      <details><summary>How do I get to Daufuskie Island?</summary><p>Daufuskie is reached by boat. Late boat details for New Year's Eve are being finalized and will be posted on this page and emailed to every ticket holder.</p></details>
+      <details><summary>How do I get to Daufuskie Island?</summary><p>Daufuskie is reached by boat. Take the ferry from Broad Creek Marina, 18 Simmons Road, Hilton Head Island. Evening return boat details for New Year's Eve are emailed to every ticket holder before the event.</p></details>
       <details><summary>Questions?</summary><p>Call us at <a href="tel:+18433428687">(843) 342-8687</a>.</p></details>
     </div>
     <div class="nye-card ticket">
@@ -618,7 +618,7 @@
       if(remaining!==null&&qty>remaining){err.textContent='Only '+remaining+' seat'+(remaining===1?'':'s')+' left. We adjusted your order.';render();return;}
       if(typeof window.__processDonation!=='function'){err.textContent='Checkout is not available right now. Please call (843) 342-8687.';render();return;}
       buy.disabled=true;buy.textContent='Opening secure checkout...';
-      var p=window.__processDonation({amount:PRICE,quantity:qty,email:email,name:name,productName:"New Year's Eve on Daufuskie ticket",productDescription:'Thursday, December 31, 2026. Old Daufuskie Crab Co. at Freeport Marina. Three-course dinner with champagne.',message:String(qty)});
+      var p=window.__processDonation({amount:PRICE,quantity:qty,email:email,name:name,productName:"New Year's Eve on Daufuskie ticket",productDescription:'Thursday, December 31, 2026, 5:00 to 9:00 PM. Old Daufuskie Crab Co. at Freeport Marina. Three-course dinner with champagne.',message:String(qty)});
       if(p&&p.catch)p.catch(function(){err.textContent='Checkout could not start. Please try again or call (843) 342-8687.';render();});
     });
   });
