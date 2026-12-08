@@ -89,6 +89,7 @@ main{padding-top:var(--nav-h)}
 .menu li{padding:12px 0;border-bottom:1px dashed var(--line);font-weight:600;font-size:1.08rem;display:flex;gap:12px;align-items:center}
 .menu li:last-child{border-bottom:0}
 .menu svg{flex:none;color:var(--gold-deep)}
+.menu li.course{font-family:var(--font-display);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);border-bottom:0;padding:16px 0 2px}
 .facts{display:grid;gap:12px;margin-top:22px}
 .facts li{background:var(--shell);border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px 18px}
 .facts b{display:block;font-family:var(--font-display);color:var(--blue-deep)}
