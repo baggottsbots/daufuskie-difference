@@ -31,6 +31,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&family=Caveat:wght@600&display=swap">
 
+
+
 <!-- Structured data for search -->
 <script type="application/ld+json">
 {
@@ -65,6 +67,23 @@
 </script>
 
 
+
+<style id="dd-pills">
+.nav-cta{gap:8px}
+.nav-cta .btn.pill{padding:10px 16px;font-size:.88rem;line-height:1;white-space:nowrap}
+.nav-cta .btn.pill-gold{background:#e6be6e;color:#0e2f5c;box-shadow:0 6px 16px rgba(201,154,60,.30)}
+.nav-cta .btn.pill-gold:hover{background:#f0cf85;color:#0e2f5c}
+.nav-list a{white-space:nowrap}
+@media (min-width:1101px){.nav-inner{gap:14px}.nav-list{gap:0}.nav-list a{padding:9px 9px;font-size:.92rem}}
+@media (max-width:1100px){.primary-nav{display:none}.nav-toggle{display:inline-flex}.nav-cta .btn.pill{display:inline-flex}}
+@media (max-width:640px){.nav-inner{gap:8px}.nav-cta{gap:6px}.nav-cta .btn.pill{padding:8px 11px;font-size:.8rem}.nav-toggle{width:40px;height:40px;border-radius:10px}}
+@media (max-width:380px){.brand img{height:34px}.nav-cta{gap:5px}.nav-cta .btn.pill{padding:7px 9px;font-size:.74rem}}
+.nav-cta .btn.pill-gold{position:relative;overflow:hidden;isolation:isolate;animation:nyeGlow 2.8s ease-in-out infinite}
+.nav-cta .btn.pill-gold::after,.nye-promo-btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.8),rgba(255,255,255,0));transform:skewX(-20deg);animation:nyeShine 3.4s ease-in-out infinite;pointer-events:none;z-index:1}
+@keyframes nyeShine{0%,60%{left:-70%}100%{left:140%}}
+@keyframes nyeGlow{0%,100%{box-shadow:0 0 0 0 rgba(240,207,133,0),0 6px 16px rgba(201,154,60,.30)}50%{box-shadow:0 0 16px 4px rgba(240,207,133,.85),0 6px 16px rgba(201,154,60,.30)}}
+@media (prefers-reduced-motion:reduce){.nav-cta .btn.pill-gold,.nav-cta .btn.pill-gold::after,.nye-promo-btn,.nye-promo-btn::after{animation:none}}
+</style>
 
 <!-- SEO Meta Tags -->
 <title>Daufuskie Island Barge Schedule | Plan Your Trip</title>
@@ -397,7 +416,8 @@
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-red always" href="tel:+18432909336">Call Barge</a>
+      <a class="btn pill pill-gold always" href="https://daufuskiedifference.com/new-years-eve/">NYE Tickets</a>
+      <a class="btn btn-red pill always" href="tel:+18432909336">Call Barge</a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span></button>
     </div>
   </div>
