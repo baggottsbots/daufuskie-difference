@@ -138,6 +138,22 @@
 </script>
 
 
+<style id="dd-pills">
+.nav-cta{gap:8px}
+.nav-cta .btn.pill{padding:10px 16px;font-size:.88rem;line-height:1;white-space:nowrap}
+.nav-cta .btn.pill-gold{background:#e6be6e;color:#0e2f5c;box-shadow:0 6px 16px rgba(201,154,60,.30)}
+.nav-cta .btn.pill-gold:hover{background:#f0cf85;color:#0e2f5c}
+.nav-list a{white-space:nowrap}
+@media (min-width:1101px){.nav-inner{gap:14px}.nav-list{gap:0}.nav-list a{padding:9px 9px;font-size:.92rem}}
+@media (max-width:1100px){.primary-nav{display:none}.nav-toggle{display:inline-flex}.nav-cta .btn.pill{display:inline-flex}}
+@media (max-width:640px){.nav-inner{gap:8px}.nav-cta{gap:6px}.nav-cta .btn.pill{padding:8px 11px;font-size:.8rem}.nav-toggle{width:40px;height:40px;border-radius:10px}}
+@media (max-width:380px){.brand img{height:34px}.nav-cta{gap:5px}.nav-cta .btn.pill{padding:7px 9px;font-size:.74rem}}
+.nav-cta .btn.pill-gold{position:relative;overflow:hidden;isolation:isolate;animation:nyeGlow 2.8s ease-in-out infinite}
+.nav-cta .btn.pill-gold::after,.nye-promo-btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.8),rgba(255,255,255,0));transform:skewX(-20deg);animation:nyeShine 3.4s ease-in-out infinite;pointer-events:none;z-index:1}
+@keyframes nyeShine{0%,60%{left:-70%}100%{left:140%}}
+@keyframes nyeGlow{0%,100%{box-shadow:0 0 0 0 rgba(240,207,133,0),0 6px 16px rgba(201,154,60,.30)}50%{box-shadow:0 0 16px 4px rgba(240,207,133,.85),0 6px 16px rgba(201,154,60,.30)}}
+@media (prefers-reduced-motion:reduce){.nav-cta .btn.pill-gold,.nav-cta .btn.pill-gold::after,.nye-promo-btn,.nye-promo-btn::after{animation:none}}
+</style>
 
 <!-- SEO Meta Tags -->
 <title>The Daufuskie Difference | Hilton Head to Daufuskie Island Ferry, Golf Carts, Dining &amp;amp; Live Music</title>
@@ -494,7 +510,8 @@
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-red always" href="https://fareharbor.com/embeds/book/islandheadhhi-broadcreek/items/263471/calendar/?ref=daufuskiedifference&amp;flow=467257&amp;full-items=yes&amp;back=https://www.daufuskiedifference.com/" target="_blank" rel="noopener">Book Ferry</a>
+      <a class="btn pill pill-gold always" href="https://daufuskiedifference.com/new-years-eve/">NYE Tickets</a>
+      <a class="btn btn-red pill always" href="https://fareharbor.com/embeds/book/islandheadhhi-broadcreek/items/263471/calendar/?ref=daufuskiedifference&amp;flow=467257&amp;full-items=yes&amp;back=https://www.daufuskiedifference.com/" target="_blank" rel="noopener">Book Ferry</a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span></button>
     </div>
   </div>
@@ -555,6 +572,20 @@
 </div>
 
 <!-- ===================== ABOUT ===================== -->
+<section class="section nye-promo" id="new-years-eve" aria-labelledby="nyePromoTitle">
+  
+  <div class="wrap nye-promo-grid">
+    <a class="nye-promo-img" href="https://daufuskiedifference.com/new-years-eve/" aria-label="Get New Year's Eve tickets"><img src="https://paymegpt.com/objects/quick-uploads/2/6040222a59e6792a.jpg" alt="New Year's Eve on Daufuskie, Thursday December 31, 2026, hosted by Danielle Hicks: prime rib dinner, champagne and live music" width="1254" height="1254" loading="lazy" decoding="async"></a>
+    <div>
+      <span class="script">Ring in 2027 on Daufuskie time.</span>
+      <h2 id="nyePromoTitle">New Year's Eve on Daufuskie</h2>
+      <p>Thursday, December 31 at Old Daufuskie Crab Co., Freeport Marina. A three-course prime rib dinner with champagne, hosted by Danielle Hicks.</p>
+      <ul class="nye-promo-facts"><li>$85 per person</li><li>Limited seating</li><li>Prepaid tickets only</li></ul>
+      <a class="btn nye-promo-btn" href="https://daufuskiedifference.com/new-years-eve/">Get NYE Tickets</a>
+    </div>
+  </div>
+</section>
+
 <section class="section bg-sand intro" id="about">
   <div class="wrap two-col">
     <div class="intro-copy" data-reveal>
@@ -615,11 +646,11 @@
         <div class="card-body"><h3>Old Daufuskie Crab Company</h3><p>Deviled crab, peel-and-eat shrimp, cold beer and the famous Scrap Iron Tea, all on the water.</p><span class="card-link">See the menu</span></div>
       </a>
       <a class="card" href="#live-music">
-        <div class="card-img"><img src="https://paymegpt.com/objects/quick-uploads/2/2aacc73594af59e2.jpg" alt="Outdoor dining area under live oaks at Freeport Marina where bands play" loading="lazy" decoding="async" width="800" height="800"></div>
+        <div class="card-img"><img src="https://paymegpt.com/objects/quick-uploads/2/69b38020a9634108.jpg" alt="Live band playing on the covered deck at Freeport Marina on Daufuskie Island" loading="lazy" decoding="async" width="1206" height="619"></div>
         <div class="card-body"><h3>Live Music</h3><p>Bands on the deck on select afternoons and evenings. Check the current lineup before you book.</p><span class="card-link">This week's lineup</span></div>
       </a>
       <a class="card" href="#cottage-rentals">
-        <div class="card-img"><img src="https://cdn.prod.website-files.com/61a00ae79ec29a7ec1eefe22/6ab431408f2b13dc79f2d1de_61a1ba5c220dfb86a80ed704_61a136c0f951cd5675c2eae4_cottages.jpeg" alt="Bright cottage bedroom with a Beach House sign on Daufuskie Island" loading="lazy" decoding="async" width="740" height="800"></div>
+        <div class="card-img"><img src="https://paymegpt.com/objects/quick-uploads/2/d7a22029191779fc.jpg" alt="Light blue cottage with a wooden deck under live oaks on Daufuskie Island" loading="lazy" decoding="async" width="1091" height="889"></div>
         <div class="card-body"><h3>Stay Overnight</h3><p>Cozy cabins and multi-bedroom units at the marina, plus rental homes across the island.</p><span class="card-link">Island lodging</span></div>
       </a>
       <a class="card" href="https://daufuskiedifference.com/daufuskie-island-barge-schedule/">
