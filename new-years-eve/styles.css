@@ -70,7 +70,7 @@ button{font:inherit;cursor:pointer}
 @media (max-width:960px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){:root{--nav-h:64px}.brand img{height:42px}.section{padding-block:56px}.footer-grid{grid-template-columns:1fr}.btn{padding:14px 22px}.nye-actions .btn{width:100%}}
 main{padding-top:var(--nav-h)}
-.nye-hero{position:relative;color:#fff;background:#081c38 url('https://platform.superstackos.com/objects/generated-images/2/1796684805731-7caf120b34e49b8c.jpg') center/cover no-repeat}
+.nye-hero{position:relative;color:#fff;background:#081c38 url('https://paymegpt.com/objects/quick-uploads/2/1cdd8b65abe8709f.jpg') center/cover no-repeat}
 .nye-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,28,56,.70),rgba(8,28,56,.86))}
 .nye-hero .wrap{position:relative;padding-block:clamp(64px,10vw,120px)}
 .nye-hero .script{color:#ffd9a8}
