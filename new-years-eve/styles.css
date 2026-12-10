@@ -124,3 +124,4 @@ main{padding-top:var(--nav-h)}
 details{background:var(--shell);border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 18px;margin-top:10px}
 summary{font-weight:700;cursor:pointer;color:var(--blue-deep)}
 details p{margin-top:8px}
+details p+p{margin-top:10px}
