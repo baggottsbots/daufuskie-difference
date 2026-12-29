@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://daufuskiedifference.com/daufuskie-difference-ferry/</loc>
+    <lastmod>2026-12-29T19:04:44.495Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://daufuskiedifference.com/daufuskie-island-cottage-rentals/</loc>
     <lastmod>2026-12-29T19:04:22.479Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -48,11 +53,6 @@
   <url>
     <loc>https://daufuskiedifference.com/restaurant/</loc>
     <lastmod>2026-12-10T14:47:37.840Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://daufuskiedifference.com/daufuskie-difference-ferry/</loc>
-    <lastmod>2026-12-08T04:07:39.409Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
