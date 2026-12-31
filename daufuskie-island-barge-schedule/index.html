@@ -532,7 +532,7 @@
       <div class="mfilters" id="filters" role="group" aria-label="Filter by month"></div>
       <div class="jump">
         <label for="jumpDate">Jump to a date</label>
-        <input type="date" id="jumpDate" min="2026-09-28" max="2026-12-31">
+        <input type="date" id="jumpDate">
         <span class="jump-msg" id="jumpMsg" role="status" hidden></span>
       </div>
     </div>
@@ -630,7 +630,7 @@
 
   /* ---------- BARGE SCHEDULE DATA: live Google Sheet ---------- */
   var SHEET_URL = 'https://docs.google.com/spreadsheets/d/1pG55Y_qApu-7Mm0AdGRZdOoKFwrnOP4EEe_3hgg7Yf4/gviz/tq?tqx=out:csv&gid=1838050786';
-  var YEAR = 2026;
+  var YEAR = new Date().getFullYear();
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var DAYNAMES = { MON:'Mon', TUES:'Tue', WED:'Wed', THUR:'Thu', FRI:'Fri', SAT:'Sat', SUN:'Sun' };
   var ROWS = [];
@@ -704,7 +704,7 @@
         var dow = cell('DAY');
         var dayKey = { SUN:'SUN', MON:'MON', TUE:'TUES', WED:'WED', THU:'THUR', FRI:'FRI', SAT:'SAT' }[dow.slice(0, 3).toUpperCase()];
         ROWS.push({
-          i: ROWS.length, month: MONTHS[date.getMonth()], mi: date.getMonth(),
+          i: ROWS.length, month: MONTHS[date.getMonth()], mi: date.getMonth(), monthKey: date.getFullYear() + '-' + date.getMonth(),
           dow: dow ? (dayKey || escapeSheetText(dow)) : days[date.getDay()],
           day: date.getDate(), year: date.getFullYear(),
           load: escapeSheetText(cell('BCM LOAD')), depart: escapeSheetText(cell('BCM DEPART')),
@@ -811,7 +811,7 @@
     var isNext = nextRow && r.i === nextRow.i;
     var cls = 'brow' + (isToday ? ' is-today' : '') + (isNext && !isToday ? ' is-next' : '');
     var tag = isToday ? '<span class="mtag">Today</span>' : (isNext ? '<span class="mtag">Next barge</span>' : '');
-    return '<li class="' + cls + '" data-idx="' + r.i + '" id="d-' + r.mi + '-' + r.day + '-' + r.i + '">' +
+    return '<li class="' + cls + '" data-idx="' + r.i + '" id="d-' + r.year + '-' + r.mi + '-' + r.day + '-' + r.i + '">' +
       '<div class="event-date"><small>' + r.month.slice(0, 3) + '</small><b>' + r.day + '</b><em>' + (DAYNAMES[r.dow] || r.dow) + '</em></div>' +
       '<div class="cell load"><span class="lab">BCM Load</span><span class="val tabular">' + pretty(r.load) + '</span>' + tag + '</div>' +
       '<div class="cell depart"><span class="lab">BCM Depart</span><span class="val tabular">' + pretty(r.depart) + '</span></div>' +
@@ -824,9 +824,9 @@
     var box = $('#scheduleList');
     var groups = [];
     ROWS.forEach(function (r) {
-      if (activeMonth !== 'all' && r.month !== activeMonth) return;
+      if (activeMonth !== 'all' && r.monthKey !== activeMonth) return;
       var g = groups[groups.length - 1];
-      if (!g || g.month !== r.month) { g = { month: r.month, rows: [] }; groups.push(g); }
+      if (!g || g.key !== r.monthKey) { g = { key: r.monthKey, month: r.month + ' ' + r.year, rows: [] }; groups.push(g); }
       g.rows.push(r);
     });
     if (!groups.length) { box.innerHTML = '<div class="empty">No barge dates listed for this month yet. Call (843) 290-9336.</div>'; return; }
@@ -839,12 +839,14 @@
   }
 
   function renderFilters() {
-    var seen = [];
-    ROWS.forEach(function (r) { if (seen.indexOf(r.month) === -1) seen.push(r.month); });
+    var seen = [], labels = {};
+    ROWS.forEach(function (r) {
+      if (seen.indexOf(r.monthKey) === -1) { seen.push(r.monthKey); labels[r.monthKey] = r.month + ' ' + r.year; }
+    });
     var opts = ['all'].concat(seen);
     var box = $('#filters');
     box.innerHTML = opts.map(function (m) {
-      return '<button type="button" class="mfilter" data-month="' + m + '" aria-pressed="' + (m === activeMonth) + '">' + (m === 'all' ? 'All dates' : m) + '</button>';
+      return '<button type="button" class="mfilter" data-month="' + m + '" aria-pressed="' + (m === activeMonth) + '">' + (m === 'all' ? 'All dates' : labels[m]) + '</button>';
     }).join('');
     box.addEventListener('click', function (e) {
       var b = e.target.closest('.mfilter'); if (!b) return;
@@ -863,7 +865,7 @@
     }
     var r = nextRow;
     eyebrow.textContent = r.time === today ? 'Barge today' : 'Next barge';
-    title.textContent = (DAYNAMES[r.dow] || r.dow) + ', ' + r.month.slice(0, 3) + ' ' + r.day;
+    title.textContent = (DAYNAMES[r.dow] || r.dow) + ', ' + r.month.slice(0, 3) + ' ' + r.day + ', ' + r.year;
     $('#nextLoad').textContent = pretty(r.load);
     $('#nextDepart').textContent = pretty(r.depart);
     $('#nextArrive').textContent = pretty(r.arrive);
@@ -884,8 +886,8 @@
         msg.textContent = 'No barge listed for that date. Please call (843) 290-9336.';
         return;
       }
-      msg.textContent = 'Showing ' + match.month + ' ' + match.day + '.';
-      if (activeMonth !== 'all' && activeMonth !== match.month) {
+      msg.textContent = 'Showing ' + match.month + ' ' + match.day + ', ' + match.year + '.';
+      if (activeMonth !== 'all' && activeMonth !== match.monthKey) {
         activeMonth = 'all';
         $$('.mfilter').forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-month') === 'all')); });
         renderList();
